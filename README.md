@@ -1,6 +1,6 @@
 # Cloud Play Lab — tvOS 17+
 
-Niezależny, prywatny prototyp natywnej aplikacji Apple TV. Nie jest produktem Microsoft ani Apple. Nie zawiera przeglądarki, nie podszywa się pod Xbox i nie obsługuje logowania Microsoft.
+Niezależny, publiczny prototyp natywnej aplikacji Apple TV. Nie jest produktem Microsoft ani Apple. Nie zawiera przeglądarki, nie podszywa się pod Xbox i nie obsługuje logowania Microsoft.
 
 ## Funkcje
 
@@ -19,7 +19,7 @@ Możesz również wygenerować niepodpisany plik urządzenia:
 ```bash
 ./scripts/build-unsigned-ipa.sh
 ```
-Wynik: `dist/CloudPlay-tvOS-unsigned.ipa` i suma SHA-256. To nie jest podpisany plik instalacyjny. W prywatnym repo istnieje ręczny workflow GitHub Actions — nie uruchamia się po pushu, aby uniknąć opłat. Sprawdź dostępne bezpłatne minuty przed uruchomieniem.
+Wynik: `dist/CloudPlay-tvOS-unsigned.ipa` i suma SHA-256. To nie jest podpisany plik instalacyjny. W repo istnieje ręczny workflow GitHub Actions na standardowym runnerze macOS. W publicznym repo standardowe GitHub Actions są bezpłatne; workflow nie uruchamia się automatycznie po pushu.
 
 Sideloadly deklaruje wsparcie tvOS. Dla Apple TV bez USB (np. 4K) według FAQ wymaga macOS, tej samej sieci i sparowania z telewizorem. Nie podawaj danych Apple ID w repozytorium.
 
